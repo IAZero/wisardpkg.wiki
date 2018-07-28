@@ -95,11 +95,34 @@ for key in patterns:
     print(key, patterns[key])
 
 ```
+
+### leaveOneOut
+This will untrain an input trained before.
+```python
+x = [1,1,1,0,0,0,0,0]
+wsd.leaveOneOut(x,"cold")
+```
+
+### leaveMoreOut
+This will untrain a list of inputs trained before.
+```python
+X = [
+   [1,1,1,0,0,0,0,0],
+   [0,0,0,0,1,1,1,1],
+]
+y = [
+   "cold",
+   "hot
+]
+wsd.leaveMoreOut(X,y)
+```
+
 ### json
 This return the configuration and ram values as JSON format converted to string.
 ```python
 print("Wisard: ", wsd.json())
 ```
+
 ### jsonConfig
 This do the same as json() method, but without ram values.
 ```python
