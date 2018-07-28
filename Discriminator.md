@@ -49,3 +49,15 @@ ramsOutput = d.classify(x)
 for ramoutput in ramsOutput:
     print("ram output: ", ramoutput)
 ```
+
+### json
+This return the configuration and ram values as JSON format converted to string.
+```python
+print("Discriminator: ", d.json())
+```
+
+### jsonConfig
+This do the same as json() method, but without ram values.
+```python
+print("Discriminator: ", d.jsonConfig())
+```
