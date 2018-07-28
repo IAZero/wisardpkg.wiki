@@ -13,4 +13,4 @@ Here you will find out how to use all the resources of this library.
 
 - Others
   - [Discriminator](https://github.com/IAZero/wisardpkg/wiki/Discriminator)
-  - Sythesizer
+  - [Sythesizer](https://github.com/IAZero/wisardpkg/wiki/Synthesizer)
