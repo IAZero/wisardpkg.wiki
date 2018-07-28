@@ -28,7 +28,7 @@ The default value for the optional parameters are showing in the example above.
 - **indexes: [list(int)]** this is to use a specific addressing of entry to the discriminators, all discriminators wiil use this addressing.
 - **base: [int]** this is the base of addressing, by default is binary addressing.
 
-### Types of return of classify:
+#### Types of return of classify:
 By default the parameters 'returnActivationDegree', returnClassesDegrees and 'returnConfidence' are false, for performance reasons.
 - **returnActivationDegree: [boolean]** when true, add the activation degree value to each output.
 - **returnConfidence: [boolean]** when true, add the confidence value to each output.
