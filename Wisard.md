@@ -1,5 +1,6 @@
 # Wisard
-## constructor:
+## constructors:
+### type 1
 ```python
 addressSize=3
 
@@ -42,6 +43,12 @@ When 'returnActivationDegree' or 'returnConfidence' are true the classify will r
 If only one of them is true, so only it will appear in the dictionary.
 when all are false, so the classify method will return a list of strings.
 
+## type 2
+```python
+jsonConfig = wsd.json()
+wsd2 = Wisard(jsonConfig)
+```
+The wisard can be saved with json or jsonConfig methods and reloaded later with this value.
 
 ## methods:
 ### train
