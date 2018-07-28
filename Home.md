@@ -9,8 +9,7 @@ Here you will find out how to use all the resources of this library.
   - [RegressionWisard](https://github.com/IAZero/wisardpkg/wiki/RegressionWisard)
 
 - Binarization
-  - KernelCanvas
-  - AverageEntry
+  - [KernelCanvas](https://github.com/IAZero/wisardpkg/wiki/KernelCanvas)
 
 - Others
   - [Discriminator](https://github.com/IAZero/wisardpkg/wiki/Discriminator)
