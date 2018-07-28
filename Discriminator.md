@@ -1,5 +1,6 @@
 # Discriminator
-## constructor:
+## constructors:
+### type 1
 ```python
 from wisardpkg import Discriminator
 
@@ -19,6 +20,13 @@ d = Discriminator(
 - **ignoreZero: [boolean]** this enable or disable the wisard to read the address zero in each RAM.
 - **completeAddressing: [boolean]** this enable or disable the automatic complete of addressing in the case when the size of entry is not divisible by address size, this create redundant information, but address all indexes of entry.
 - **base: [int]** this is the base of addressing, by default is binary addressing.
+
+### type 2
+```python
+jsonConfig = d.json()
+d2 = Discriminator(jsonConfig)
+```
+The Discriminator can be saved with json or jsonConfig methods and reloaded later with this value.
 
 ## methods:
 ### train
