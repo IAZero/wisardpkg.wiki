@@ -6,6 +6,7 @@ Here you will find out how to use all the resources of this library.
 - Models
   - [Wisard](https://github.com/IAZero/wisardpkg/wiki/Wisard)
   - [ClusWisard](https://github.com/IAZero/wisardpkg/wiki/ClusWisard)
+  - [RegressionWisard](https://github.com/IAZero/wisardpkg/wiki/RegressionWisard)
 
 - Binarization
   - KernelCanvas
