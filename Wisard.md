@@ -95,3 +95,13 @@ for key in patterns:
     print(key, patterns[key])
 
 ```
+### json
+This return the configuration and ram values as JSON format converted to string.
+```python
+print("Wisard: ", wsd.json())
+```
+### jsonConfig
+This do the same as json() method, but without ram values.
+```python
+print("Wisard: ", wsd.jsonConfig())
+```
