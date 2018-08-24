@@ -88,6 +88,7 @@ clus.train(X, y)
 clus.train(X, y2)
 
 ```
+Keep in mind that when a dataset is passed to this method, first it will train with supervised piece and after it will train with unsupervised piece.
 ### trainUnsupervised
 This method train with the data passed to it. This use the unsupervised learning.
 ```python
