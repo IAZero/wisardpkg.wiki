@@ -4,19 +4,21 @@
 addressSize = 3
 
 rwsd = RegressionWisard(
-   addressSize,              # required
-   orderedMapping=False,     # optional
-   ignoreZero=False,         # optional
-   completeAddressing=True,  # optional
-   base=2                    # optional
+   addressSize,                # required
+   orderedMapping=False,       # optional
+   completeAddressing=True,    # optional
+   useQuadradicPrecision=True, # optional
+   minZero=0,                  # optional
+   minOne=0,                   # optional
 )
 ```
 The default value for the optional parameters are showing in the example above.
 - **addressSize: [int]** is the size of addressing RAM.
 - **orderedMapping: [boolean]** this enable or disable the random mapping.
-- **ignoreZero: [boolean]** this enable or disable the RegressionWisard to read the address zero in each RAM.
 - **completeAddressing: [boolean]** this enable or disable the automatic complete of addressing in the case when the size of entry is not divisible by address size, this create redundant information, but address all indexes of entry.
-- **base: [int]** this is the base of addressing, by default is binary addressing.
+- **useQuadraticPrecision: [boolean]** if true it use quadratic precision in the calculation of output y.
+- **minZero: [int]** this set a minimum value of zeros in the address to a position in the ram.
+- **minOne: [int]** this set a minimum value of ones in the address to a position in the ram.
 
 ## methods:
 ### train
