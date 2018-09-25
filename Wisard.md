@@ -11,7 +11,7 @@ wsd = Wisard(
    completeAddressing=True,  # optional
    verbose=False,            # optional
    indexes=[],               # optional
-   base=2                    # optional
+   base=2,                   # optional
 
    ## types of return of classify
    returnActivationDegree=False, # optional
