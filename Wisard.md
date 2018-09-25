@@ -15,7 +15,7 @@ wsd = Wisard(
 
    ## types of return of classify
    returnActivationDegree=False, # optional
-   returnConfidence=False        # optional
+   returnConfidence=False,       # optional
    returnClassesDegrees=False    # optional
 )
 ```
