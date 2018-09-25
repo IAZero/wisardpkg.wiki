@@ -10,8 +10,8 @@ entrySize = 9
 d = Discriminator(
    addressSize,            # required
    entrySize,              # required
-   ignoreZero=False        # optional
-   completeAddressing=True # optional
+   ignoreZero=False,       # optional
+   completeAddressing=True,# optional
    base=2                  # optional
 )
 ```
