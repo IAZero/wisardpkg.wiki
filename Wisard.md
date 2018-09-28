@@ -28,7 +28,7 @@ The default value for the optional parameters are showing in the example above.
 - **verbose: [boolean]** enable or disable prints of the progress of train() and classify()
 - **indexes: [list(int)]** this is to use a specific addressing of entry to the discriminators, all discriminators wiil use this addressing.
 - **base: [int]** this is the base of addressing, by default is binary addressing.
-- **confidence: [int]** this is the difference between the number of active rams of the first and second discriminators classified, it is used in the classification process.
+- **confidence: [int]** this is the difference between the number of active RAMs of the first and second discriminators classified. It is used in the classification process.
 
 #### Types of return of classify:
 By default the parameters 'returnActivationDegree', returnClassesDegrees and 'returnConfidence' are false, for performance reasons.
