@@ -3,16 +3,20 @@
 ```python
 numberOfKernels = 10
 dimension = 2
-bitsByKernel = 3 # default value
+
 k = KernelCanvas(
-    numberOfKernels,   # required
-    dimension,         # required
-    bitsBykernel,      # optional
+    dimension,               # required
+    numberOfKernels,         # required
+    bitsBykernel = 3,        # optional
+    activationDegree = 0.07, # optional
+    useDirection = False     # optional
 )
 ```
-- **numberOfKernels: [int]** This the number of kernel you wish to create.
-- **dimension: [int]** This is the dimension of your input.
+- **dimension: [int]** this is the dimension of your input.
+- **numberOfKernels: [int]** this the number of kernel you wish to create.
 - **bitsByKernel: [int]** this is the number of bits by kernel in the output data.
+- **activationDegree: [float]** this is the proportion of how many kernels will be activated.
+- **useDirection: [boolean]** this activate the use of direction of the data.  
 
 ## methods:
 # transform
