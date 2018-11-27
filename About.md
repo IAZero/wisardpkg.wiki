@@ -5,4 +5,4 @@
 * Leopoldo Lusquino
 * Priscila Lima
 * Felipe França
-* Gabriel Dominoni
+* Gabriel Bhering
