@@ -25,7 +25,7 @@ This method receive a list of points in double precision with dimension passed i
 ```python
 from random import random
 
-k = KernelCanvas(10,2,3)
+kc = KernelCanvas(10,2,3)
 
 sequenceData = []
 for i in range(100):
