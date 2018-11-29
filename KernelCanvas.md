@@ -4,7 +4,7 @@
 numberOfKernels = 10
 dimension = 2
 
-k = KernelCanvas(
+kc = KernelCanvas(
     dimension,               # required
     numberOfKernels,         # required
     bitsBykernel = 3,        # optional
