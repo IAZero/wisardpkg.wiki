@@ -63,7 +63,7 @@ This return the configuration and ram values as JSON format converted to string.
 ```python
 print("Discriminator: ", d.json())
 # or pass true as parameter to save ram data in files (this is useful for huge rams)
-print("Discriminator: ", d.json(True))
+print("Discriminator: ", d.json(True,"path/to/save/data"))
 ```
 
 ### jsonConfig
