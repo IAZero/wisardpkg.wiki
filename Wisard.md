@@ -130,6 +130,8 @@ wsd.leaveMoreOut(X,y)
 This return the configuration and ram values as JSON format converted to string.
 ```python
 print("Wisard: ", wsd.json())
+# or pass true as parameter to save ram data in files (this is useful for huge rams)
+print("Wisard: ", wsd.json(True))
 ```
 
 ### jsonConfig
