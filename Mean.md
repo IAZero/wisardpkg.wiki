@@ -1,4 +1,5 @@
 # Mean
+### just in the alfa version 2.0.0a4
 There are several functions used to make predictions see them below:
 
 ## PowerMean
