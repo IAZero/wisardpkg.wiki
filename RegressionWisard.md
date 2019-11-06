@@ -17,7 +17,7 @@ The default value for the optional parameters are showing in the example above.
 - **addressSize: [int]** is the size of addressing RAM.
 - **orderedMapping: [boolean]** this enable or disable the random mapping.
 - **completeAddressing: [boolean]** this enable or disable the automatic complete of addressing in the case when the size of entry is not divisible by address size, this create redundant information, but address all indexes of entry.
-- **mean: [Mean]** this is the function used to make predictions [see more](https://bitbucket.org/fellowshipoftheram/hiddenwisardpkg/wiki/Mean).
+- **mean: [Mean]** this is the function used to make predictions [see more](https://github.com/IAZero/wisardpkg/wiki/Mean).
 
 ## methods:
 ### train
