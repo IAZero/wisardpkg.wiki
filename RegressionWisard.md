@@ -40,7 +40,7 @@ y = [
       0.8
     ]
 ds = DataSet(X, y)
-wsd.train(ds)
+rwsd.train(ds)
 ```
 ### predict
 This method predict the output value, based on what it learn.
@@ -55,5 +55,5 @@ X = [
     ]
 ds = DataSet(X)
 # the output is a list of floats, this represent the target value reached based on input.
-out = wsd.predict(ds)
+out = rwsd.predict(ds)
 ```
